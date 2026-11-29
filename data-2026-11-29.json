@@ -5,7 +5,7 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "total_stars": "27,655",
+      "total_stars": "27,658",
       "period_stars": "1,367",
       "is_chinese": false
     },
@@ -14,7 +14,7 @@
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "total_stars": "329,331",
+      "total_stars": "329,335",
       "period_stars": "819",
       "is_chinese": false
     },
@@ -23,7 +23,7 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "total_stars": "67,726",
+      "total_stars": "67,727",
       "period_stars": "561",
       "is_chinese": false
     },
@@ -50,7 +50,7 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "language": "TypeScript",
-      "total_stars": "212,491",
+      "total_stars": "212,494",
       "period_stars": "717",
       "is_chinese": false
     },
@@ -59,7 +59,7 @@
       "url": "https://github.com/nginx/nginx",
       "description": "The official NGINX Open Source repository.",
       "language": "C",
-      "total_stars": "33,793",
+      "total_stars": "33,794",
       "period_stars": "135",
       "is_chinese": false
     },
@@ -86,7 +86,7 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "total_stars": "77,012",
+      "total_stars": "77,013",
       "period_stars": "513",
       "is_chinese": false
     },
@@ -104,7 +104,7 @@
       "url": "https://github.com/mjmirza/app-store-compliance",
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "language": "Shell",
-      "total_stars": "8,804",
+      "total_stars": "8,805",
       "period_stars": "908",
       "is_chinese": false
     },
@@ -122,7 +122,7 @@
       "url": "https://github.com/toeverything/AFFiNE",
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
-      "total_stars": "80,030",
+      "total_stars": "80,031",
       "period_stars": "498",
       "is_chinese": false
     },
@@ -131,7 +131,7 @@
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
-      "total_stars": "20,695",
+      "total_stars": "20,696",
       "period_stars": "654",
       "is_chinese": true
     },
@@ -178,7 +178,7 @@
       "url": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "total_stars": "4,987",
+      "total_stars": "4,988",
       "period_stars": "1,695",
       "is_chinese": false
     },
@@ -196,7 +196,7 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "total_stars": "77,012",
+      "total_stars": "77,013",
       "period_stars": "5,043",
       "is_chinese": false
     },
@@ -250,7 +250,7 @@
       "url": "https://github.com/we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
-      "total_stars": "18,376",
+      "total_stars": "18,377",
       "period_stars": "1,285",
       "is_chinese": false
     },
@@ -277,7 +277,7 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "total_stars": "12,404",
+      "total_stars": "12,405",
       "period_stars": "3,065",
       "is_chinese": false
     }
