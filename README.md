@@ -9,7 +9,7 @@
 ## 最新一期
 
 <!-- LATEST:START -->
-**最新一期：[2026-12-03 日报](daily/2026-12-03.md)**
+**最新一期：[2026-12-04 日报](daily/2026-12-04.md)**
 
 本期中文项目速览：jingyaogong/minimind、XiaoYouChR/Ghost-Downloader-3、zhouxiaoka/autoclip 等 3 个。
 <!-- LATEST:END -->
@@ -17,6 +17,7 @@
 ## 历史索引
 
 <!-- INDEX:START -->
+- [2026-12-04](daily/2026-12-04.md)
 - [2026-12-03](daily/2026-12-03.md)
 - [2026-12-02](daily/2026-12-02.md)
 - [2026-12-01](daily/2026-12-01.md)
