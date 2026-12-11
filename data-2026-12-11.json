@@ -1,30 +1,57 @@
 {
   "daily": [
     {
-      "name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "total_stars": "22,061",
-      "period_stars": "832",
-      "is_chinese": true
-    },
-    {
-      "name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "total_stars": "16,688",
-      "period_stars": "1,741",
-      "is_chinese": false
-    },
-    {
       "name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "total_stars": "35,935",
-      "period_stars": "438",
+      "total_stars": "36,348",
+      "period_stars": "469",
+      "is_chinese": false
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "total_stars": "84,717",
+      "period_stars": "453",
+      "is_chinese": false
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "total_stars": "22,779",
+      "period_stars": "1,555",
+      "is_chinese": true
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "total_stars": "92,754",
+      "period_stars": "673",
+      "is_chinese": false
+    },
+    {
+      "name": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "language": "Python",
+      "total_stars": "23,379",
+      "period_stars": "175",
+      "is_chinese": true
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "total_stars": "70,498",
+      "period_stars": "1,288",
       "is_chinese": false
     },
     {
@@ -32,53 +59,8 @@
       "url": "https://github.com/forcedotcom/sf-skills",
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
-      "total_stars": "1,385",
-      "period_stars": "6",
-      "is_chinese": false
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "total_stars": "270,328",
-      "period_stars": "384",
-      "is_chinese": false
-    },
-    {
-      "name": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
-      "total_stars": "69,790",
-      "period_stars": "2,235",
-      "is_chinese": false
-    },
-    {
-      "name": "XiaomingX/ai-money-maker-handbook",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "language": "CSS",
-      "total_stars": "11,268",
-      "period_stars": "1,184",
-      "is_chinese": true
-    },
-    {
-      "name": "zed-industries/gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "total_stars": "4,718",
-      "period_stars": "948",
-      "is_chinese": false
-    },
-    {
-      "name": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "total_stars": "92,390",
-      "period_stars": "239",
+      "total_stars": "1,456",
+      "period_stars": "213",
       "is_chinese": false
     },
     {
@@ -86,45 +68,81 @@
       "url": "https://github.com/MiniMax-AI/minimax-code",
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
-      "total_stars": "3,068",
-      "period_stars": "201",
+      "total_stars": "3,253",
+      "period_stars": "413",
       "is_chinese": false
     },
     {
-      "name": "elastic/elasticsearch",
-      "url": "https://github.com/elastic/elasticsearch",
-      "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "language": "Java",
-      "total_stars": "79,449",
-      "period_stars": "238",
+      "name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "total_stars": "9,979",
+      "period_stars": "24",
       "is_chinese": false
     },
     {
-      "name": "PurpleDoubleD/locally-uncensored",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "language": "TypeScript",
-      "total_stars": "7,527",
-      "period_stars": "1,102",
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "total_stars": "209,042",
+      "period_stars": "645",
+      "is_chinese": false
+    },
+    {
+      "name": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "total_stars": "5,906",
+      "period_stars": "65",
+      "is_chinese": false
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "total_stars": "2,056",
+      "period_stars": "12",
+      "is_chinese": false
+    },
+    {
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "total_stars": "11,944",
+      "period_stars": "1,312",
+      "is_chinese": true
+    },
+    {
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "total_stars": "5,199",
+      "period_stars": "1,078",
+      "is_chinese": false
+    },
+    {
+      "name": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "total_stars": "17,278",
+      "period_stars": "531",
       "is_chinese": false
     }
   ],
   "weekly": [
     {
-      "name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "total_stars": "22,490",
-      "period_stars": "5,893",
-      "is_chinese": false
-    },
-    {
       "name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "total_stars": "16,688",
+      "total_stars": "17,326",
       "period_stars": "6,347",
       "is_chinese": false
     },
@@ -133,8 +151,26 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "total_stars": "5,724",
+      "total_stars": "5,982",
       "period_stars": "2,859",
+      "is_chinese": false
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "total_stars": "22,686",
+      "period_stars": "5,893",
+      "is_chinese": false
+    },
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "total_stars": "60,438",
+      "period_stars": "9,398",
       "is_chinese": false
     },
     {
@@ -142,7 +178,7 @@
       "url": "https://github.com/andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "total_stars": "22,942",
+      "total_stars": "23,143",
       "period_stars": "2,909",
       "is_chinese": false
     },
@@ -151,35 +187,17 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
-      "total_stars": "138,781",
+      "total_stars": "139,039",
       "period_stars": "6,790",
       "is_chinese": false
     },
     {
-      "name": "Niko1221/Strata",
-      "url": "https://github.com/Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "total_stars": "59,949",
-      "period_stars": "9,398",
-      "is_chinese": false
-    },
-    {
-      "name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "total_stars": "92,327",
-      "period_stars": "1,566",
-      "is_chinese": false
-    },
-    {
-      "name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "total_stars": "173,412",
-      "period_stars": "18,651",
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "total_stars": "10,927",
+      "period_stars": "3,337",
       "is_chinese": false
     },
     {
@@ -187,7 +205,7 @@
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "total_stars": "25,397",
+      "total_stars": "25,448",
       "period_stars": "1,179",
       "is_chinese": false
     },
@@ -196,80 +214,8 @@
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "total_stars": "33,674",
+      "total_stars": "33,734",
       "period_stars": "2,610",
-      "is_chinese": false
-    },
-    {
-      "name": "laravel/rust",
-      "url": "https://github.com/laravel/rust",
-      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
-      "language": "TypeScript",
-      "total_stars": "3,143",
-      "period_stars": "945",
-      "is_chinese": false
-    },
-    {
-      "name": "laravel/rust-framework",
-      "url": "https://github.com/laravel/rust-framework",
-      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
-      "language": "Rust",
-      "total_stars": "1,247",
-      "period_stars": "349",
-      "is_chinese": false
-    },
-    {
-      "name": "ArnasDon/wacrm",
-      "url": "https://github.com/ArnasDon/wacrm",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "language": "TypeScript",
-      "total_stars": "4,327",
-      "period_stars": "1,372",
-      "is_chinese": false
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "total_stars": "10,697",
-      "period_stars": "3,337",
-      "is_chinese": false
-    },
-    {
-      "name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "total_stars": "23,133",
-      "period_stars": "1,756",
-      "is_chinese": false
-    },
-    {
-      "name": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "total_stars": "83,206",
-      "period_stars": "2,496",
-      "is_chinese": false
-    },
-    {
-      "name": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "total_stars": "107,534",
-      "period_stars": "4,584",
-      "is_chinese": false
-    },
-    {
-      "name": "figma/mcp-server-guide",
-      "url": "https://github.com/figma/mcp-server-guide",
-      "description": "A guide on how to use the Figma MCP server",
-      "language": "Python",
-      "total_stars": "2,575",
-      "period_stars": "304",
       "is_chinese": false
     },
     {
@@ -277,9 +223,81 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "total_stars": "22,061",
+      "total_stars": "22,779",
       "period_stars": "1,916",
       "is_chinese": true
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "total_stars": "4,372",
+      "period_stars": "1,372",
+      "is_chinese": false
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "total_stars": "175,230",
+      "period_stars": "18,651",
+      "is_chinese": false
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "total_stars": "92,354",
+      "period_stars": "1,566",
+      "is_chinese": false
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "total_stars": "33,133",
+      "period_stars": "1,540",
+      "is_chinese": false
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "total_stars": "83,293",
+      "period_stars": "2,496",
+      "is_chinese": false
+    },
+    {
+      "name": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "total_stars": "10,511",
+      "period_stars": "2,255",
+      "is_chinese": false
+    },
+    {
+      "name": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "language": "Rust",
+      "total_stars": "6,712",
+      "period_stars": "1,789",
+      "is_chinese": false
+    },
+    {
+      "name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "total_stars": "2,595",
+      "period_stars": "304",
+      "is_chinese": false
     }
   ]
 }
