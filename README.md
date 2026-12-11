@@ -9,7 +9,7 @@
 ## 最新一期
 
 <!-- LATEST:START -->
-**最新一期：[2026-12-10 日报](daily/2026-12-10.md)**
+**最新一期：[2026-12-11 日报](daily/2026-12-11.md)**
 
 本期中文项目速览：langbot-app/LangBot、XiaomingX/ai-money-maker-handbook 等 2 个。
 <!-- LATEST:END -->
@@ -17,6 +17,7 @@
 ## 历史索引
 
 <!-- INDEX:START -->
+- [2026-12-11](daily/2026-12-11.md)
 - [2026-12-10](daily/2026-12-10.md)
 - [2026-12-09](daily/2026-12-09.md)
 - [2026-12-08](daily/2026-12-08.md)
