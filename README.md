@@ -9,14 +9,15 @@
 ## 最新一期
 
 <!-- LATEST:START -->
-**最新一期：[2026-12-11 日报](daily/2026-12-11.md)**
+**最新一期：[2026-12-12 日报](daily/2026-12-12.md)**
 
-本期中文项目速览：langbot-app/LangBot、KKKKhazix/khazix-skills、XiaomingX/ai-money-maker-handbook 等 3 个。
+本期中文项目速览：langbot-app/LangBot、twobirdsfly/Hentai-Park 等 2 个。
 <!-- LATEST:END -->
 
 ## 历史索引
 
 <!-- INDEX:START -->
+- [2026-12-12](daily/2026-12-12.md)
 - [2026-12-11](daily/2026-12-11.md)
 - [2026-12-10](daily/2026-12-10.md)
 - [2026-12-09](daily/2026-12-09.md)
